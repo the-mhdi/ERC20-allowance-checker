@@ -1,0 +1,55 @@
+# Example configurations for different networks
+
+# ====================
+# ETHEREUM MAINNET
+# ====================
+# spender_address: "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb"
+# chain_id: 1
+# rpc_url: "https://eth-mainnet.g.alchemy.com/v2/YOUR_API_KEY"
+# erc20_contract: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"  # USDC
+# output_file: "eth_mainnet_results.txt"
+
+# ====================
+# POLYGON
+# ====================
+# spender_address: "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb"
+# chain_id: 137
+# rpc_url: "https://polygon-mainnet.g.alchemy.com/v2/YOUR_API_KEY"
+# erc20_contract: "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"  # USDC on Polygon
+# output_file: "polygon_results.txt"
+
+# ====================
+# ARBITRUM ONE
+# ====================
+# spender_address: "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb"
+# chain_id: 42161
+# rpc_url: "https://arb-mainnet.g.alchemy.com/v2/YOUR_API_KEY"
+# erc20_contract: "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8"  # USDC on Arbitrum
+# output_file: "arbitrum_results.txt"
+
+# ====================
+# OPTIMISM
+# ====================
+# spender_address: "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb"
+# chain_id: 10
+# rpc_url: "https://opt-mainnet.g.alchemy.com/v2/YOUR_API_KEY"
+# erc20_contract: "0x7F5c764cBc14f9669B88837ca1490cCa17c31607"  # USDC on Optimism
+# output_file: "optimism_results.txt"
+
+# ====================
+# BSC (Binance Smart Chain)
+# ====================
+# spender_address: "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb"
+# chain_id: 56
+# rpc_url: "https://bsc-dataseed.binance.org/"
+# erc20_contract: "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"  # USDC on BSC
+# output_file: "bsc_results.txt"
+
+# ====================
+# COMMON ERC20 TOKENS (Ethereum Mainnet)
+# ====================
+# USDC: 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
+# USDT: 0xdAC17F958D2ee523a2206206994597C13D831ec7
+# DAI:  0x6B175474E89094C44Da98b954EedeAC495271d0F
+# WETH: 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2
+# WBTC: 0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599
